@@ -1,0 +1,12 @@
+wheel
+streamlit
+watchdog
+
+requests
+
+ollama
+
+pandas
+numpy
+
+feedparser

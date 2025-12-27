@@ -1,6 +1,6 @@
 export ENV_NAME=Default
 export ENV_HOME=$PWD
-export ENV_VSCODE=Learning_Ollama
+export ENV_VSCODE=53_Learning_Ollama
 
 . venv env        init
 . venv vscode     init
